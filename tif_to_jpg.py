@@ -14,3 +14,4 @@ def convert_tif_to_jpg(src_folder, dst_folder):
 
 # 设置路径
 convert_tif_to_jpg("/home/root123/data/Fine-Grained Farmland Dataset/test/img", "datasets/fgfd_yolo/images/test")
+# test
